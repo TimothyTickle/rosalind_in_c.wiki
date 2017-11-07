@@ -1,0 +1,1 @@
+1. [Problem 1](https://github.com/TimothyTickle/rosalind_in_c/wiki/problem_1)
